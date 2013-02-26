@@ -1,8 +1,17 @@
+http://en.wikipedia.org
+http://zh.wikipedia.org
+http://bo.xianguo.com
+http://techmeme.com/mini
+http://hackerne.ws
+http://wap.36kr.com
+http://weiwuhui.com
+http://m.huxiu.com 
 
-http://blog.youxu.info
+###
 
 https://github.com/sgsgit/pub1/wiki/linkb
 https://github.com/sgsgit/pub1/wiki/linkc
+http://blog.youxu.info
 
 
 zzz
