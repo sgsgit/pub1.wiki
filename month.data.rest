@@ -12,7 +12,6 @@ sgold='''
 Date	Open	High	Low	Close	Avg Vol	Adj Close*
 * Close price adjusted for dividends and splits.
 
-
 Nov 2, 2015	108.64	108.84	101.98	103.09	5,808,400	103.09
 Oct 1, 2015	106.98	113.99	106.63	109.30	6,037,400	109.30
 Sep 1, 2015	109.63	110.82	105.27	106.86	5,513,000	106.86
