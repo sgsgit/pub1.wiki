@@ -7,6 +7,7 @@ https://github.com/kanaka/miniMAL
  http://dwz.cn/hxyGldY
 
 ##
+```
 sgold='''
 
 Date	Open	High	Low	Close	Avg Vol	Adj Close*
@@ -81,3 +82,4 @@ Jun 1, 2010	119.88	123.56	117.05	121.68	15,364,700	121.68
 May 28, 2010	118.48	118.90	117.63	118.88	23,158,800	118.88
 
 '''
+```
