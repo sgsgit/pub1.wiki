@@ -1,3 +1,6 @@
+```
+jslibs
+
 ##
 U=function(x){return x(x)}
 
@@ -38,3 +41,4 @@ console.log (  y2 ( fac ) (3) )
 
 
 //## nodejs test ok 
+```
