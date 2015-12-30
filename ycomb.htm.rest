@@ -1,3 +1,5 @@
+'''
+
 ya = (f) ->
  U do
    (x) ->
@@ -17,3 +19,4 @@ fixb = (f) ->
   a= (x) -> -> f(x x) ...arguments
   a a
 ##
+'''
