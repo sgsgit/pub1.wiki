@@ -28,3 +28,5 @@ dengshao http://weibo.cn/iptv
 
 mouce http://weibo.cn/mouce
 
+stock http://weibo.cn/stocknews88
+
